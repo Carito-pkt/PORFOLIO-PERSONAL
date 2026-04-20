@@ -1,14 +1,14 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
+import { Nanvar } from './components/Nanvar'
+import { MenuData } from './data/menuData'
+import {HomePage} from './pages/Home'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
+      <Nanvar items={MenuData}></Nanvar>
+      <HomePage></HomePage>
     </>
   )
 }

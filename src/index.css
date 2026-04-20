@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --color-primary: #1E3A5F;
+    --color-secundary: #F14781;
+    --color-accent: #C9A227;
+    --color-text-wh: #fff;
+    --color-text-gs: #D8DDE2;
+    --color-text:#000;
+    --text-title: 24px;
+    --text-paragraph:12px;
+    --text-subtitle:14px;
+}

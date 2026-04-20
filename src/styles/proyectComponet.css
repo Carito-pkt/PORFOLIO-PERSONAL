@@ -1,0 +1,42 @@
+.proyects__section{
+    display: flex;
+    padding: 3% 5%;
+    gap: 40px;
+}
+
+.section_izq,
+.section__dcha{
+    width: 50%;
+    gap:25px;
+    flex-direction: column;
+    display: flex;
+}
+
+.section_izq img,
+.section__dcha img{
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px;
+}
+
+p{
+    font-size: var(--text-subtitle);
+    text-align: justify;
+}
+
+button{
+    border-radius: 15px;
+    background-color: var(--color-secundary);
+    border: none;
+    padding: 8px 10px;
+    color: var(--color-text-wh);
+    width: 20%;
+}
+
+.izq__grap,
+.dcha__grap{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
